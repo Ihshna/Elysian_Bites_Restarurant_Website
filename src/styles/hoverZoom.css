@@ -1,0 +1,11 @@
+
+.menu-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  will-change: transform;
+}
+
+.menu-card:hover,
+.menu-card:focus-visible {
+  transform: scale(1.06);                              
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.15);          
+}
